@@ -1,1 +1,2 @@
 This is testing for VS Code with Git-1.0
+This is new line and adding anothe line in v1.0
