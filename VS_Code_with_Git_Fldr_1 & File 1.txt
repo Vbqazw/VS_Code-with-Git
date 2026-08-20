@@ -1,1 +1,2 @@
 This is for testing a file 1 in folder VS_Code_with Git folder 1.
+Adding 2nd line in VS_Code_with_Git_Fldr_1 & File 1
