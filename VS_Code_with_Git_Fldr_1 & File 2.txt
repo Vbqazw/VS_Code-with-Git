@@ -1,0 +1,1 @@
+This is second file in VS_Code_with_Git_Fldr_1 & File 2
